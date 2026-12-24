@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 > nul
-cd /d "C:\wordtest\2.homepage\고등학생\조문정"
+cd /d "C:\wordtest\2.homepage\학생\조문정"
 echo 업로드 중...
 git add .
 git commit -m "Auto upload %date% %time%"
